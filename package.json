@@ -20,7 +20,7 @@
     "@headlessui/react": "2.2.0",
     "@paralleldrive/cuid2": "^2.2.2",
     "@tanstack/react-table": "^8.21.2",
-    "better-sqlite3": "^11.9.1",
+    "better-sqlite3": "^12.11.1",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.13",
     "jotai": "2.12.2",
